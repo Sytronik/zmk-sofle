@@ -347,7 +347,7 @@ layers:
   - Sft+T
   - $$mdi:arrow-down-bold$$
   - Y
-  - N
+  - {t: N, s: B}
   - P
   - O
   - {t: ;, s: ':'}
@@ -653,19 +653,19 @@ layers:
 combos:
 - p: [41, 42]
   k: {t: X, h: '$$mdi:apple-keyboard-command$$'}
-  l: [base, qwerty]
+  l: [base, qwerty, ipad, sero2]
 - p: [42, 43]
   k: {t: C, h: '$$mdi:apple-keyboard-command$$'}
-  l: [base, qwerty]
+  l: [base, qwerty, ipad, sero2]
 - p: [43, 44]
   k: {t: V, h: '$$mdi:apple-keyboard-command$$'}
-  l: [base, qwerty]
+  l: [base, qwerty, ipad, sero2]
 - p: [28, 29, 30]
   k: {t: S, h: '$$mdi:apple-keyboard-command$$'}
-  l: [base, qwerty]
+  l: [base, qwerty, ipad, sero2]
 - p: [16, 17]
   k: {t: F, h: '$$mdi:apple-keyboard-command$$'}
-  l: [base, qwerty]
+  l: [base, qwerty, ipad, sero2]
 - p: [41, 42]
   k: Ctl+X
   l: [win, qwert_w]
@@ -677,4 +677,4 @@ combos:
   l: [win, qwert_w]
 - p: [39, 57]
   k: '&soft_off'
-  l: [base, qwerty, win, qwert_w]
+  l: [base, qwerty, win, qwert_w, ipad, sero2]
